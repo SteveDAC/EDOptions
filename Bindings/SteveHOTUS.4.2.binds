@@ -43,7 +43,7 @@
 	<RollAxisRaw>
 		<Binding Device="ThrustMasterTFlightHOTASX" Key="Joy_XAxis" />
 		<Inverted Value="0" />
-		<Deadzone Value="0.07562500" />
+		<Deadzone Value="0.00000000" />
 	</RollAxisRaw>
 	<RollLeftButton>
 		<Primary Device="Keyboard" Key="Key_Q" />
@@ -82,7 +82,7 @@
 	<VerticalThrustRaw>
 		<Binding Device="ThrustMasterTFlightHOTASX" Key="Joy_UAxis" />
 		<Inverted Value="0" />
-		<Deadzone Value="0.00000000" />
+		<Deadzone Value="0.08700000" />
 	</VerticalThrustRaw>
 	<UpThrustButton>
 		<Primary Device="Keyboard" Key="Key_W" />
@@ -263,13 +263,11 @@
 		<Deadzone Value="0.00000000" />
 	</AheadThrust_Landing>
 	<ForwardThrustButton_Landing>
-		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_5">
-			<Modifier Device="ThrustMasterTFlightHOTASX" Key="Joy_9" />
-		</Primary>
+		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_5" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</ForwardThrustButton_Landing>
 	<BackwardThrustButton_Landing>
-		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_5" />
+		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_4" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</BackwardThrustButton_Landing>
 	<ToggleFlightAssist>
@@ -314,7 +312,9 @@
 	</SelectTarget>
 	<CycleNextTarget>
 		<Primary Device="Keyboard" Key="Key_G" />
-		<Secondary Device="{NoDevice}" Key="" />
+		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_POV1Up">
+			<Modifier Device="ThrustMasterTFlightHOTASX" Key="Joy_9" />
+		</Secondary>
 	</CycleNextTarget>
 	<CyclePreviousTarget>
 		<Primary Device="{NoDevice}" Key="" />
@@ -322,9 +322,7 @@
 	</CyclePreviousTarget>
 	<SelectHighestThreat>
 		<Primary Device="Keyboard" Key="Key_H" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_3">
-			<Modifier Device="ThrustMasterTFlightHOTASX" Key="Joy_9" />
-		</Secondary>
+		<Secondary Device="{NoDevice}" Key="" />
 	</SelectHighestThreat>
 	<CycleNextHostileTarget>
 		<Primary Device="{NoDevice}" Key="" />
@@ -371,12 +369,12 @@
 		<Secondary Device="{NoDevice}" Key="" />
 	</TargetNextRouteSystem>
 	<PrimaryFire>
-		<Primary Device="Mouse" Key="Mouse_1" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_1" />
+		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_1" />
+		<Secondary Device="Keyboard" Key="Key_Numpad_Decimal" />
 	</PrimaryFire>
 	<SecondaryFire>
-		<Primary Device="Mouse" Key="Mouse_2" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_2" />
+		<Primary Device="ThrustMasterTFlightHOTASX" Key="Joy_2" />
+		<Secondary Device="Keyboard" Key="Key_Numpad_0" />
 	</SecondaryFire>
 	<CycleFireGroupNext>
 		<Primary Device="Keyboard" Key="Key_N" />
@@ -406,9 +404,7 @@
 	</DeployHeatSink>
 	<ShipSpotLightToggle>
 		<Primary Device="Keyboard" Key="Key_Period" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_POV1Up">
-			<Modifier Device="ThrustMasterTFlightHOTASX" Key="Joy_9" />
-		</Secondary>
+		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_12" />
 	</ShipSpotLightToggle>
 	<RadarRangeAxis>
 		<Binding Device="{NoDevice}" Key="" />
@@ -981,11 +977,11 @@
 	</MultiCrewToggleMode>
 	<MultiCrewPrimaryFire>
 		<Primary Device="Mouse" Key="Mouse_1" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_1" />
+		<Secondary Device="{NoDevice}" Key="" />
 	</MultiCrewPrimaryFire>
 	<MultiCrewSecondaryFire>
 		<Primary Device="Mouse" Key="Mouse_2" />
-		<Secondary Device="ThrustMasterTFlightHOTASX" Key="Joy_2" />
+		<Secondary Device="{NoDevice}" Key="" />
 	</MultiCrewSecondaryFire>
 	<MultiCrewPrimaryUtilityFire>
 		<Primary Device="{NoDevice}" Key="" />
