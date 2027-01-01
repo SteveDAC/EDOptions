@@ -1,3 +1,8 @@
+There where errors when loading preset file: Custom.4.1.binds
+There are multiple entries of binding "MouseGUI" Only the first will be used
+There are multiple entries of binding "MouseGUI" Only the first will be used
+Missing devices: GamePad
+
 There where errors when loading preset file: Steve.4.0.binds
 There are multiple entries of binding "MouseGUI" Only the first will be used
 There are multiple entries of binding "MouseGUI" Only the first will be used
@@ -206,9 +211,4 @@ Failed to find GUID for device: 28DE11FF
 Failed to find GUID for device: 28DE11FF
 Failed to find GUID for device: 28DE11FF
 Failed to find GUID for device: 28DE11FF
-
-There where errors when loading preset file: Custom.4.1.binds
-There are multiple entries of binding "MouseGUI" Only the first will be used
-There are multiple entries of binding "MouseGUI" Only the first will be used
-Missing devices: GamePad
 

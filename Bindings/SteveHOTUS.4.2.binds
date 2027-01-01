@@ -82,7 +82,7 @@
 	<VerticalThrustRaw>
 		<Binding Device="ThrustMasterTFlightHOTASX" Key="Joy_UAxis" />
 		<Inverted Value="0" />
-		<Deadzone Value="0.08700000" />
+		<Deadzone Value="0.02475000" />
 	</VerticalThrustRaw>
 	<UpThrustButton>
 		<Primary Device="Keyboard" Key="Key_W" />
@@ -138,7 +138,7 @@
 	<ThrottleAxis>
 		<Binding Device="ThrustMasterTFlightHOTASX" Key="Joy_ZAxis" />
 		<Inverted Value="1" />
-		<Deadzone Value="0.00000000" />
+		<Deadzone Value="0.04462500" />
 	</ThrottleAxis>
 	<ThrottleRange Value="" />
 	<ToggleReverseThrottleInput>
@@ -496,6 +496,10 @@
 		<Primary Device="{NoDevice}" Key="" />
 		<Secondary Device="{NoDevice}" Key="" />
 	</TriggerColonisationModule>
+	<TriggerScanNeutraliser>
+		<Primary Device="{NoDevice}" Key="" />
+		<Secondary Device="{NoDevice}" Key="" />
+	</TriggerScanNeutraliser>
 	<UIFocus>
 		<Primary Device="Keyboard" Key="Key_LeftShift" />
 		<Secondary Device="{NoDevice}" Key="" />
